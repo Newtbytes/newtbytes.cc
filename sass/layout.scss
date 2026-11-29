@@ -49,7 +49,10 @@ main {
 	max-width: clamp(min(93.75vw, 50ch), 70vw, 80ch);
 
 	// prevent lists from going behind the sidebar
-	ul, ol, blockquote, aside {
+	ul,
+	ol,
+	blockquote,
+	aside {
 		overflow: hidden;
 	}
 }
@@ -169,11 +172,11 @@ footer:not(main *)::after {
 	}
 }
 
-.menu > :first-child {
+.menu> :first-child {
 	margin-top: 12px;
 }
 
-.menu > :last-child {
+.menu> :last-child {
 	margin-bottom: 12px;
 }
 
@@ -215,9 +218,12 @@ nav ol {
 }
 
 .marquee {
-	--s: 150px; /* size of the images */
-	--d: 25s; /* animation duration */
-	--n: 12; /* number of visible images */
+	--s: 150px;
+	/* size of the images */
+	--d: 25s;
+	/* animation duration */
+	--n: 12;
+	/* number of visible images */
 
 	display: flex;
 	overflow: hidden;
@@ -232,13 +238,27 @@ nav ol {
 	--s: 150px;
 }
 
-img {
+.marquee>* {
+	flex: none;
+	/* the row overflows on purpose, so don't let a linked image shrink to nothing */
 	width: var(--s);
-	offset: shape(from calc(var(--s)/-2) 50%,hline by calc(sibling-count()*max(100%/var(--n),var(--s))));
+	offset: shape(from calc(var(--s)/-2) 50%, hline by calc(sibling-count()*max(100%/var(--n), var(--s))));
 	animation: x var(--d) linear infinite calc(-1*sibling-index()*var(--d)/sibling-count());
 }
-@keyframes x { 
-	to { offset-distance: 100%; }
+
+.marquee>a {
+	line-height: 0;
+	/* no baseline gap under the image */
+
+	>img {
+		width: 100%;
+	}
+}
+
+@keyframes x {
+	to {
+		offset-distance: 100%;
+	}
 }
 
 
