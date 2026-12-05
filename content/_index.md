@@ -52,6 +52,8 @@ Here's a very short and overly vague list of my interests:
 - Neocities: <a rel="me" href="https://neocities.org/site/newtbytes">neocities.org/site/newtbytes</a>
 - toyhouse: <a rel="me" href="https://toyhou.se/newtbytes">toyhou.se/newtbytes</a>
 - transfem.social: <a rel="me" href="https://transfem.social/@newtbytes">@newtbytes@transfem.social</a>
+- chess.com: <a rel="me" href="https://www.chess.com/member/newtbytes">newtbytes</a>
+- lichess.org: <a rel="me" href="https://lichess.org/@/newtbytes">newtbytes</a>
 {% </censor> %}
 
 {{ <divider name="happy-star" /> }}
